@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "kurum_oyun_motorlari/talent14/yildiz-yolu/index.html"
+        ],
+        "createdAt": "2026-12-06T16:48:34.338Z",
+        "reason": "Claude: night-sky star game, glow marks lit stars and the hint card (domain lighting)"
+      }
+    ]
+  }
+}
